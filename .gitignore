@@ -1,0 +1,11 @@
+build/
+.cache/
+managed_components/
+dependencies.lock
+sdkconfig
+sdkconfig.old
+*.o
+*.a
+*.bin
+*.elf
+*.map

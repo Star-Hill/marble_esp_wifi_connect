@@ -1,0 +1,10 @@
+dependencies:
+  idf: '>=5.3'
+description: ESP32 WiFi Configuration Component (C language version), supports station mode, AP config mode, SmartConfig, and multiple SSID management.
+files:
+  exclude:
+    - .git
+    - dist
+license: MIT
+repository: https://github.com/Star-Hill/marble_esp_wifi_connect.git
+version: 1.0.0
