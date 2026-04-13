@@ -6,5 +6,6 @@ files:
     - .git
     - dist
 license: MIT
+name: marble_esp_wifi_connect
 repository: https://github.com/Star-Hill/marble_esp_wifi_connect.git
 version: 1.0.0
