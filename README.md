@@ -1,6 +1,6 @@
 # marble_esp_wifi_connect
 
-ESP32 WiFi 连接管理组件（纯 C 语言版本），基于 [78/esp-wifi-connect](https://github.com/78/esp-wifi-connect) 重构而来。
+ESP32 WiFi 连接管理组件（纯 C 语言版本）。
 
 功能与原组件完全一致，将 C++ 实现全部转换为标准 C（`.c` / `.h`），便于在纯 C 项目中使用。
 
